@@ -1,7 +1,7 @@
 [package]
 name = "pcspodrska"
 version = "1.5.5"
-authors = ["rustdesk <info@rustdesk.com>"]
+authors = ["rustdesknebo <nebojsa@pcservice.co.me>"]
 edition = "2021"
 build= "build.rs"
 description = "RustDesk Remote Desktop"
