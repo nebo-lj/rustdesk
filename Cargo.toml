@@ -1,11 +1,11 @@
 [package]
-name = "pcspodrska"
+name = "rustdesk"
 version = "1.5.5"
 authors = ["rustdesknebo <nebojsa@pcservice.co.me>"]
 edition = "2021"
 build= "build.rs"
 description = "RustDesk Remote Desktop"
-default-run = "pcspodrska"
+default-run = "rustdesk"
 rust-version = "1.75"
 
 [lib]
